@@ -1,0 +1,9 @@
+com/achtenmann/planner/domain/Agent.class
+com/achtenmann/planner/domain/SimulationResult.class
+com/achtenmann/planner/domain/AgentResponse.class
+com/achtenmann/planner/service/OpenAIService.class
+com/achtenmann/planner/AchtenmannPlannerApplication.class
+com/achtenmann/planner/service/SimulationService.class
+com/achtenmann/planner/domain/Case.class
+com/achtenmann/planner/controller/CaseController.class
+com/achtenmann/planner/domain/DiscussionRound.class

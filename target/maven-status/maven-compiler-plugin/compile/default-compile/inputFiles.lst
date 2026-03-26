@@ -1,0 +1,9 @@
+/app/src/main/java/com/achtenmann/planner/domain/SimulationResult.java
+/app/src/main/java/com/achtenmann/planner/domain/AgentResponse.java
+/app/src/main/java/com/achtenmann/planner/domain/Case.java
+/app/src/main/java/com/achtenmann/planner/domain/Agent.java
+/app/src/main/java/com/achtenmann/planner/AchtenmannPlannerApplication.java
+/app/src/main/java/com/achtenmann/planner/controller/CaseController.java
+/app/src/main/java/com/achtenmann/planner/service/OpenAIService.java
+/app/src/main/java/com/achtenmann/planner/domain/DiscussionRound.java
+/app/src/main/java/com/achtenmann/planner/service/SimulationService.java
